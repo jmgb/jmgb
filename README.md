@@ -40,7 +40,7 @@
     <tr><td>⚖️ <a href="https://residenciafiscal.org/"><strong>Residencia Fiscal</strong></a></td><td>AI assistant built on 106 Spanish court rulings (2015–2025) on tax residency (Art. 9 LIRPF). Answers residency questions citing the exact ruling and the judge's reasoning.</td></tr>
     <tr><td>📊 <a href="https://topinvestors.net"><strong>TopInvestors</strong></a></td><td>Real-time analysis of your stocks through the lens of the <strong>top 100 market analysts</strong> — expert insights without the raw-data overwhelm.</td></tr>
     <tr><td>⚡ <a href="https://rapidticker.com"><strong>RapidTicker</strong></a></td><td>Ultra-fast stock alerts via Email, WhatsApp &amp; Telegram. Monitors SEC filings, press releases, NASDAQ &amp; FINRA and pushes market-moving news within seconds.</td></tr>
-    <tr><td>💬 <a href="https://guapify.me/"><strong>Guapify</strong></a></td><td>Consumer AI that enhances and optimizes photos to improve first impressions and match rate on dating apps.</td></tr>
+    <tr><td>💬 <a href="https://guapify.netlify.app"><strong>Guapify</strong></a></td><td>Consumer AI that enhances and optimizes photos to improve first impressions and match rate on dating apps.</td></tr>
     <tr><td>🏋️ <a href="https://reservagym.com/"><strong>ReservaGym</strong></a></td><td>Auto-books your favorite gym classes <strong>the exact second</strong> slots open — no more refreshing the app at midnight.</td></tr>
     <tr><td>🏛️ <a href="https://nievescalvo.com"><strong>Nieves Calvo</strong></a></td><td>Fast, SEO-friendly portfolio for an architect &amp; interior designer. Static hosting + dynamic UX, deployed on Cloudflare's edge.</td></tr>
   </tbody>
