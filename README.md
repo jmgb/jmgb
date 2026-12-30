@@ -2,9 +2,9 @@
 
 **Software engineer + MBA** building and shipping **AI-powered SaaS products end-to-end**.
 
-[![Website](https://img.shields.io/badge/Website-miguelgutierrezbarquin.com-black)](https://miguelgutierrezbarquin.com/)
 [![Presupuestor](https://img.shields.io/badge/Building-presupuestor.com-blueviolet)](https://presupuestor.com/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Miguel_Gutiérrez--Barquín-blue)](https://www.linkedin.com/in/miguelgutierrezbarquin/)
+[![PyPI](https://img.shields.io/pypi/v/neutral-llm-gateway?label=neutral-llm-gateway)](https://pypi.org/project/neutral-llm-gateway/)
 
 **TL;DR**
 
@@ -17,7 +17,7 @@
 
 ---
 
-## 🚀 Products I've built & launched
+## 🚀 What I'm building
 
 <table>
   <thead>
@@ -29,28 +29,26 @@
   <tbody>
     <tr><td>🧱 <a href="https://presupuestor.com/"><strong>Presupuestor</strong></a></td><td>AI that generates professional construction &amp; renovation budgets in minutes, using up-to-date market prices. Built for pros tired of quoting by hand.</td></tr>
     <tr><td>📣 <a href="https://comunicador.org/"><strong>Comunicador</strong></a></td><td>Helps organizations turn the news that matters into clear, timely social media content.</td></tr>
-    <tr><td>📈 <a href="https://aiship.co/"><strong>AIShip</strong></a></td><td>Finance software with AI trading bots that automatically buy and sell US-listed stocks based on news published by the SEC.</td></tr>
-    <tr><td>🚀 <a href="https://empresadeuno.com/"><strong>Empresa de Uno</strong></a></td><td>A community for solo entrepreneurs building and scaling companies with AI agents.</td></tr>
-    <tr><td>🐾 <a href="https://tuli.es/"><strong>Tuli</strong></a></td><td>AI-powered pet photo service that turns your pet into a new creative adventure every week.</td></tr>
-    <tr><td>🎮 <a href="https://cincodias.elpais.com/cincodias/2019/12/19/companias/1576740983_574323.html"><strong>PlayGiga</strong></a></td><td>Cloud gaming platform acquired by Facebook in 2019.</td></tr>
-    <tr><td>⚽ <a href="https://www.draftea.mx/"><strong>Draftea</strong></a></td><td>Fantasy sports platform for Mexico.</td></tr>
-    <tr><td>📱 <a href="https://mencantabrand.com/"><strong>MencantaBrand</strong></a></td><td>Started as Mencanta, a “Tinder for fashion” app; it later evolved into a women’s clothing brand.</td></tr>
-    <tr><td>💼 <a href="https://pymechat.com"><strong>PymeChat</strong></a></td><td><em>“Your AI agent ready in 2 minutes”</em> — enter your website URL and get a 24/7 sales &amp; support agent on web and WhatsApp. Plug &amp; play for non-technical SMEs.</td></tr>
+    <tr><td>💼 <a href="https://pymechat.com"><strong>PymeChat</strong></a></td><td>AI sales &amp; support agent for SMEs on web and WhatsApp, set up from your website URL.</td></tr>
     <tr><td>🏙️ <a href="https://licenciator.es/"><strong>Licenciator</strong></a></td><td>B2B AI for Spanish urban-planning entities (ECUs): automatic document verification, virtual assistant for license queries, and AI-drafted technical reports.</td></tr>
-    <tr><td>⚖️ <a href="https://residenciafiscal.org/"><strong>Residencia Fiscal</strong></a></td><td>AI assistant built on 106 Spanish court rulings (2015–2025) on tax residency (Art. 9 LIRPF). Answers residency questions citing the exact ruling and the judge's reasoning.</td></tr>
-    <tr><td>📊 <a href="https://topinvestors.net"><strong>TopInvestors</strong></a></td><td>Real-time analysis of your stocks through the lens of the <strong>top 100 market analysts</strong> — expert insights without the raw-data overwhelm.</td></tr>
-    <tr><td>⚡ <a href="https://rapidticker.com"><strong>RapidTicker</strong></a></td><td>Ultra-fast stock alerts via Email, WhatsApp &amp; Telegram. Monitors SEC filings, press releases, NASDAQ &amp; FINRA and pushes market-moving news within seconds.</td></tr>
-    <tr><td>💬 <a href="https://guapify.netlify.app"><strong>Guapify</strong></a></td><td>Consumer AI that enhances and optimizes photos to improve first impressions and match rate on dating apps.</td></tr>
-    <tr><td>🏋️ <a href="https://reservagym.com/"><strong>ReservaGym</strong></a></td><td>Auto-books your favorite gym classes <strong>the exact second</strong> slots open — no more refreshing the app at midnight.</td></tr>
-    <tr><td>🏛️ <a href="https://nievescalvo.com"><strong>Nieves Calvo</strong></a></td><td>Fast, SEO-friendly portfolio for an architect &amp; interior designer. Static hosting + dynamic UX, deployed on Cloudflare's edge.</td></tr>
+    <tr><td>⚖️ <a href="https://residenciafiscal.org/"><strong>Residencia Fiscal</strong></a></td><td>Experimental, open-source research tool for tax professionals, built on 106 Spanish court rulings (2015–2025) on tax residency (Art. 9 LIRPF): what evidence courts accept, what they reject and why.</td></tr>
+    <tr><td>📈 <a href="https://aiship.co/"><strong>AIShip</strong></a></td><td>Financial-intelligence software that reads SEC filings and press releases in real time, for research reports and automated trading.</td></tr>
+    <tr><td>🐾 <a href="https://tuli.es/"><strong>Tuli</strong></a></td><td>AI-powered pet photo service that turns your pet into a new creative adventure every week.</td></tr>
   </tbody>
 </table>
 
 ---
 
-## 🤖 AI & automation portfolio (2023–2025)
+## 🤖 How a company of one runs on agents
 
-A selection of AI-driven systems I've designed and built for clients and myself:
+Systems I've designed and built to run my own products and for clients:
+
+- **Autofix control plane** — agents that pick up production errors from Sentry across several product repos. One agent writes the fix and an independent one reviews it; both must confirm a regression test, and a fix only counts as done once it is merged and its deployment is confirmed.
+- **Field inspection & AI reports** *(client project, in production)* — a mobile app that captures voice notes, photos and video on site, even offline, and drafts the inspection report in Word. Every AI-written paragraph cites its source or is left flagged for a human to complete.
+- **Accounting over WhatsApp** *(in development)* — an MCP server that lets business owners query their accounting software in plain language. Any change to the data needs explicit confirmation first.
+
+<details>
+<summary><strong>Earlier AI &amp; automation work</strong></summary>
 
 - **AI Algotrader** — trading bot that analyzes SEC filings from publicly traded companies to derive signals.
 - **AI Setter Chatbot** — multichannel agent (Instagram, WhatsApp, web) that qualifies leads and automates customer engagement.
@@ -61,17 +59,27 @@ A selection of AI-driven systems I've designed and built for clients and myself:
 - **LinkedIn Automation** — Chrome extension that automates content engagement to grow visibility and reach.
 - **Pet Owners Chatbot** — WhatsApp-style assistant answering pet care, behavior and lifestyle questions.
 
+</details>
+
 ---
 
 ## 🔓 Open source
 
-### Projects I maintain
+- 🧰 [**neutral-llm-gateway**](https://github.com/jmgb/llm-gateway-python) — a small, honest gateway for LLM calls in Python, [on PyPI](https://pypi.org/project/neutral-llm-gateway/). Typed contracts, thin provider adapters (OpenAI, Gemini, Groq, OpenRouter and more) and explicit accounting of retries, fallbacks, tokens and cost: unreported usage is `None`, unknown cost is never a fake `$0`, and a fallback is never silent. Extracted from the LLM plumbing behind several of my products.
+- ⚖️ [**residenciafiscal**](https://github.com/jmgb/residenciafiscal) — the code and source rulings behind Residencia Fiscal. The pipeline is designed so other countries can be added by contributing their case law.
 
-- 🧰 [**neutral-llm-gateway**](https://github.com/jmgb/llm-gateway-python) — a small, honest gateway for LLM calls in Python. Typed contracts (Pydantic v2, `mypy --strict`), thin adapters for OpenAI / Gemini / Groq, and explicit accounting of retries, fallbacks, tokens and cost: unreported usage is `None`, unknown cost is never a fake `$0`, and a fallback is never silent. Extracted from the LLM plumbing behind several of the products above.
+---
 
-### Contributions to other projects
+## 📦 Earlier projects & other launches
 
-- 🎬 [**OpenMontage**](https://github.com/calesthio/OpenMontage) (44k+ ★) — [PR #395](https://github.com/calesthio/OpenMontage/pull/395): *manifest-defined checkpoint approval profiles* — **reviewed and approved by the maintainer**. Lets a project pick its own human-approval policy without touching pipeline defaults: cheap stages run to a full composition preview, a single approval is recorded at `compose`, and the approved resume token becomes mandatory before any **paid** avatar generation runs. Fails closed by design — the persisted project marker is authoritative, so a per-call profile can never override it. +1013 / −30 across 13 files, including a 482-line contract suite covering defaults, profile overrides, approval persistence and resume validation.
+- 🎮 [**PlayGiga**](https://cincodias.elpais.com/cincodias/2019/12/19/companias/1576740983_574323.html) — cloud gaming platform acquired by Facebook in 2019.
+- ⚽ [**Draftea**](https://www.draftea.mx/) — co-founded as a fantasy sports platform for Mexico; now a sports betting product.
+- ⚡ [**RapidTicker**](https://rapidticker.com) — real-time stock alerts from SEC filings and press releases.
+- 📊 [**TopInvestors**](https://topinvestors.net) — stock analysis through the lens of the top 100 market analysts.
+- 🏋️ [**ReservaGym**](https://reservagym.com/) — auto-books gym classes the second slots open.
+- 💬 [**Guapify**](https://guapify.netlify.app) — AI photo enhancement for dating profiles.
+- 📱 [**MencantaBrand**](https://mencantabrand.com/) — started as a “Tinder for fashion” app and became a women's clothing brand.
+- 🏛️ [**Nieves Calvo**](https://nievescalvo.com) — portfolio site for an architect & interior designer.
 
 ---
 
@@ -83,7 +91,7 @@ A selection of AI-driven systems I've designed and built for clients and myself:
 
 **Backend & infra** · FastAPI · PostgreSQL (Supabase) · Redis · Docker · Cloudflare Workers / Pages · Netlify
 
-**AI & automation** · LLM agents & assistants (OpenAI, Gemini, Claude) · REST APIs / webhooks · n8n · Make
+**AI & automation** · LLM agents & assistants (OpenAI, Gemini, Claude) · Claude Code & Codex · MCP servers · REST APIs / webhooks · n8n · Make
 
 ---
 
@@ -93,6 +101,6 @@ A selection of AI-driven systems I've designed and built for clients and myself:
 
 ## 📫 Get in touch
 
-- 🌐 Website: [miguelgutierrezbarquin.com](https://miguelgutierrezbarquin.com/)
-- 🧱 Building: [presupuestor.com](https://presupuestor.com/)
 - 👥 LinkedIn: [linkedin.com/in/miguelgutierrezbarquin](https://www.linkedin.com/in/miguelgutierrezbarquin/)
+- 🧱 Building: [presupuestor.com](https://presupuestor.com/)
+- 🌐 Website: [miguelgutierrezbarquin.com](https://miguelgutierrezbarquin.com/)
